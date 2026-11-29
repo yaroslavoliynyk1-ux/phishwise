@@ -26,3 +26,19 @@
 .muted {
     color: #475569;
 }
+/* Additional accessibility contrast improvements */
+body {
+    color: #1e293b;
+}
+
+footer {
+    color: #475569;
+}
+
+footer a {
+    color: #1d4ed8;
+}
+
+:root {
+    --muted: #475569;
+}
