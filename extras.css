@@ -6,3 +6,23 @@
 .menu-toggle{display:none}.nav .links{min-width:0}.card,.grid>*,.two>*{min-width:0;overflow-wrap:anywhere}.example{overflow-wrap:anywhere}.feature-strip>*{min-width:0}.menu-toggle:focus-visible{outline:3px solid #f0b84e}
 @media(max-width:1050px){.top{position:relative}.nav{justify-content:space-between;gap:10px;padding:12px 16px}.nav .brand{font-size:22px}.menu-toggle{display:inline-flex;align-items:center;gap:8px;color:white;background:#2b4269;border:1px solid #61769a;border-radius:9px;padding:9px 13px;cursor:pointer;min-height:44px}.nav .links{display:none;width:100%;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}.nav .links.open{display:grid}.nav .links button{text-align:left;min-height:44px;font-size:14px;padding:8px 10px}.nav .links button:focus-visible{outline-offset:-3px}}
 @media(max-width:740px){main{padding:18px 14px 40px}.hero{padding:28px 22px}.hero h1{font-size:clamp(28px,7vw,38px);letter-spacing:-.8px}.hero p{font-size:16px}.eyebrow{letter-spacing:1px}.section-title{font-size:28px}.card{padding:18px}.intro-panel{padding:20px}.message-head,.message-body{padding:16px}.message-body{min-height:120px}.choice button{min-height:48px}.actions .btn{max-width:100%;white-space:normal}.tabs button{min-height:44px}.feature-strip b{font-size:18px}.step{padding-left:48px}}
+/* Accessibility: improved color contrast */
+.btn {
+    background-color: #1d4ed8;
+    color: #ffffff;
+}
+
+.btn:hover {
+    background-color: #1e40af;
+    color: #ffffff;
+}
+
+.btn.outline {
+    background-color: #ffffff;
+    color: #1d4ed8;
+    border-color: #1d4ed8;
+}
+
+.muted {
+    color: #475569;
+}
